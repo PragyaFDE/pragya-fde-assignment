@@ -1,0 +1,10 @@
+[
+  {"slug": "meet-professor", "region_slug": "stack-town", "kind": "intro", "xp_reward": 50, "order_idx": 1,
+   "title": "Meet the Professor", "description": "Get your Field Kit and meet your companion, Echo."},
+  {"slug": "restaurant-tour", "region_slug": "stack-town", "kind": "tour", "xp_reward": 100, "order_idx": 2,
+   "title": "Tour the Restaurant", "description": "Visit all four buildings in Stack Town: the Dining Room, the Waiter's Post, the Kitchen and the Pantry."},
+  {"slug": "first-transmission", "region_slug": "stack-town", "kind": "curl", "xp_reward": 150, "order_idx": 3,
+   "title": "First Transmission", "description": "Use curl or Postman to send a POST /calls request with your Field Key. Watch it arrive on the Field Radio."},
+  {"slug": "status-code-duel", "region_slug": "stack-town", "kind": "duel", "xp_reward": 150, "order_idx": 4,
+   "title": "Win the Status Code Duel", "description": "Beat the Wild Request in the Duel Arena: pick the right status code for each request."}
+]

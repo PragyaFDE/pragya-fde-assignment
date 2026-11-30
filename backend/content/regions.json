@@ -1,0 +1,20 @@
+[
+  {"slug": "stack-town", "name": "Stack Town", "week": "Week 1", "order_idx": 1, "is_open": true,
+   "tagline": "Where every app is a restaurant.",
+   "description": "Learn the four parts of every app: the Dining Room (frontend), the Waiter (API), the Kitchen (backend) and the Pantry (database). Send your first real API request and win the Status Code Duel."},
+  {"slug": "voice-valley", "name": "Voice Valley", "week": "Week 2", "order_idx": 2, "is_open": false,
+   "tagline": "Ears, brain, mouth.",
+   "description": "How a voice agent hears, thinks and talks: STT, LLM and TTS, plus latency, turn-taking and interruptions. Explore the RevRag agent settings, one tab at a time."},
+  {"slug": "telephony-harbor", "name": "Telephony Harbor", "week": "Week 3", "order_idx": 3, "is_open": false,
+   "tagline": "Every call has a lifecycle.",
+   "description": "SIP and no-SIP, the campaign call lifecycle, signed webhooks, and how clients connect us to their CRMs. Plus how LLMs work and how to make them make fewer things up."},
+  {"slug": "sdk-city", "name": "SDK City", "week": "Week 4", "order_idx": 4, "is_open": false,
+   "tagline": "The agent, inside the app.",
+   "description": "The in-app agent SDK, platform by platform, debugging with the RevRag MCP, and the A/B Lab where nobody stops a test early."},
+  {"slug": "cloud-peaks", "name": "Cloud Peaks", "week": "Week 5", "order_idx": 5, "is_open": false,
+   "tagline": "The tea stall that opens when you arrive.",
+   "description": "Lambda, DynamoDB, S3 and CloudWatch, partner routing through hooks.revrag.ai, and the infosec questions every client asks."},
+  {"slug": "client-summit", "name": "Client Summit", "week": "Week 6", "order_idx": 6, "is_open": false,
+   "tagline": "The final boss is a scoping call.",
+   "description": "See the platform through the product team's eyes, then face the summit: scope a real client request and design the solution."}
+]

@@ -1,0 +1,8 @@
+[
+  {"slug": "note-env", "region_slug": "stack-town", "author": "Satender Yadav: FDE Manager", "role": "Forward Deployed Engineering",
+   "body": "Spend your first week listening to real customer calls before you change anything. Know the problem well before you start on the fix. Most issues aren't where they first appear to be. Treat every deployment as your own. Verify each change yourself in the client's UAT/live environment before you tell anyone it's done."},
+  {"slug": "note-why", "region_slug": "stack-town", "author": "Placeholder: Tech Lead", "role": "Engineering",
+   "body": "Claude writes the code, but you own it. Keep asking 'why?' until you could explain it to a client's developer without notes."},
+  {"slug": "note-errors", "region_slug": "stack-town", "author": "Shivika Arora: Enterprise AE", "role": "Customer Success",
+   "body": "Be ready to unlearn before you learn. Anyone can spin up an agent with Claude, but doing great work here (and enjoying it) starts with learning the RevRag platform and the RevRag way."}
+]

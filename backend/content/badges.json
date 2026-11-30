@@ -1,0 +1,9 @@
+[
+  {"slug": "full-stack-badge", "region_slug": "stack-town", "name": "Full-Stack Badge", "xp_bonus": 100,
+   "description": "You know how the Dining Room, Waiter, Kitchen and Pantry work together, and you've sent a real request through them."},
+  {"slug": "echo-badge", "region_slug": "voice-valley", "name": "Echo Badge", "xp_bonus": 100, "description": "Mastered the ears → brain → mouth loop."},
+  {"slug": "harbor-badge", "region_slug": "telephony-harbor", "name": "Harbor Badge", "xp_bonus": 100, "description": "Traced a call from pre-call to the webhook."},
+  {"slug": "embed-badge", "region_slug": "sdk-city", "name": "Embed Badge", "xp_bonus": 100, "description": "Put an agent inside an app."},
+  {"slug": "lambda-badge", "region_slug": "cloud-peaks", "name": "Lambda Badge", "xp_bonus": 100, "description": "Built a Lambda that only opens when you arrive."},
+  {"slug": "summit-badge", "region_slug": "client-summit", "name": "Summit Badge", "xp_bonus": 200, "description": "Scoped a client request like a real FDE."}
+]
